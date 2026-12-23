@@ -51,9 +51,9 @@ The call to `vehicle.displayInfo()` in the loop illustrates **polymorphism**. Wh
 
 ## Program output
 
-The first two vehicles share a driver but print different specifications. The electric car is the only vehicle that prints a battery capacity.
+In this IntelliJ IDEA run of `Main`, Arman's license number appears under both the Toyota and the Honda. For the Nissan, `Car.displayInfo()` prints the door count and fuel type before `ElectricCar.displayInfo()` adds the battery capacity.
 
-<img src="docs/screenshots/fleet.png" width="630" alt="Main run showing all four vehicles with their assigned drivers, engine messages and details">
+![IntelliJ IDEA console showing all four vehicles, their drivers and exit code 0](docs/screenshots/fleet.png)
 
 ## Tests
 
@@ -66,9 +66,7 @@ java -cp out VehicleSystemTest
 
 The ten checks cover each concrete class separately, driver sharing and reassignment, missing drivers, and the order of the full array traversal. The individual cases use different brands and years from the demo to check that the constructors pass the supplied values through the hierarchy. A failed check throws an `AssertionError`.
 
-<img src="docs/screenshots/checks.png" width="756" alt="All ten checks passed, with exit code zero">
-
-Both screenshots show the Java processes' standard output and exit codes in a Swing output viewer.
+![IntelliJ IDEA console showing all ten VehicleSystemTest checks passing and exit code 0](docs/screenshots/checks.png)
 
 ## Reflection
 
