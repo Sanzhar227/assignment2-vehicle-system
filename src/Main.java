@@ -12,7 +12,6 @@ public class Main {
         truck.assignDriver(dana);
         electricCar.assignDriver(dana);
 
-        // The runtime type of each object determines which methods run.
         Vehicle[] fleet = {car, motorcycle, truck, electricCar};
         for (Vehicle vehicle : fleet) {
             vehicle.startEngine();
